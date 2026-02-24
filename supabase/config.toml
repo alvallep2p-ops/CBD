@@ -1,0 +1,16 @@
+project_id = "bxfuzxzwensfqewrjbnm"
+
+[api]
+port = 54321
+external_url = "https://bxfuzxzwensfqewrjbnm.supabase.co"
+
+[db]
+port = 54322
+
+[auth]
+site_url = "https://bxfuzxzwensfqewrjbnm.supabase.co"
+additional_redirect_urls = ["https://localhost:3000"]
+jwt_expiry = 3600
+
+[storage]
+file_size_limit = "50MB"
